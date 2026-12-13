@@ -1,0 +1,42 @@
+{
+  "ink": {
+    "name": "Ink",
+    "hex": "#121316",
+    "use": "Crow, text on light"
+  },
+  "parchment": {
+    "name": "Parchment",
+    "hex": "#F2EEE4",
+    "use": "Light background"
+  },
+  "graphite": {
+    "name": "Graphite",
+    "hex": "#4A4C52",
+    "use": "Secondary text on light"
+  },
+  "amber": {
+    "name": "Amber",
+    "hex": "#F2A93B",
+    "use": "Beak, legs, badges; links on dark. Not for text on light"
+  },
+  "blue": {
+    "name": "Crow blue",
+    "hex": "#34506F",
+    "use": "Links and labels on light, the crow's wing"
+  },
+  "soot": {
+    "name": "Soot",
+    "hex": "#1C1D22",
+    "use": "Panels and code blocks on dark"
+  },
+  "bone": {
+    "name": "Bone",
+    "hex": "#E9E4D8",
+    "use": "Text on dark"
+  },
+  "ash": {
+    "name": "Ash",
+    "hex": "#A29E94",
+    "use": "Secondary text on dark"
+  }
+}

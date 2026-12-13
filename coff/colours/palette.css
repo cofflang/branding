@@ -1,0 +1,10 @@
+:root {
+  --coff-ink: #121316;  /* Ink: Crow, text on light */
+  --coff-parchment: #F2EEE4;  /* Parchment: Light background */
+  --coff-graphite: #4A4C52;  /* Graphite: Secondary text on light */
+  --coff-amber: #F2A93B;  /* Amber: Beak, legs, badges; links on dark. Not for text on light */
+  --coff-blue: #34506F;  /* Crow blue: Links and labels on light, the crow's wing */
+  --coff-soot: #1C1D22;  /* Soot: Panels and code blocks on dark */
+  --coff-bone: #E9E4D8;  /* Bone: Text on dark */
+  --coff-ash: #A29E94;  /* Ash: Secondary text on dark */
+}
